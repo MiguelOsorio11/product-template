@@ -1,0 +1,4 @@
+com\caseware\templateupdate\merge\CumulativeDiffMergerTest.class
+com\caseware\templateupdate\phrasing\PhrasingContractValidatorTest.class
+com\caseware\templateupdate\extraction\DiffExtractorTest.class
+com\caseware\templateupdate\planner\UpdateJobPlannerTest.class

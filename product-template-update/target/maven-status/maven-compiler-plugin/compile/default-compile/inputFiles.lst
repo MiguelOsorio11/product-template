@@ -1,0 +1,17 @@
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\extraction\DiffExtractor.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\extraction\JsonDiffExtractor.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\merge\ChainedCumulativeDiffMerger.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\merge\CumulativeDiffMerger.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\model\ChangeType.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\model\FieldChange.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\model\RawChangeType.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\model\RawDiffEntry.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\model\RawTemplateDiff.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\model\UpdateSkeleton.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\phrasing\Phraser.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\phrasing\PhrasingContractValidator.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\phrasing\ValidationResult.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\planner\EngagementRef.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\planner\GroupingUpdateJobPlanner.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\planner\UpdateJob.java
+A:\Projects\Interviews\caseware-architect-design\product-template-update\src\main\java\com\caseware\templateupdate\planner\UpdateJobPlanner.java
